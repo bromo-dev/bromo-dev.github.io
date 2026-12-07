@@ -1,6 +1,6 @@
 name: deploy
 
-# Builds the site and publishes it with GitHub Pages, at https://bromo.dev (public/CNAME).
+# Builds the site and publishes it with GitHub Pages, at https://developer.bromo.dev (the custom domain in the Pages settings).
 # Repository settings: Pages, source "GitHub Actions".
 on:
   push:

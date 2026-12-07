@@ -17,6 +17,17 @@ hero:
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
+## What bromo-dev builds
+
+bromo-dev builds open-source extensions for OpenTelemetry auto-instrumentation, the agents that trace an application
+without changes to its code. They add what production systems need and the upstream projects leave out: one request id
+that follows a request through every service, in Java and in Python alike, and control over which outbound calls carry
+trace headers, so that partners outside your system never receive internal ids.
+
+Each extension loads through the official extension points of OpenTelemetry, ships as a single file, and has no
+dependencies of its own. Install it next to the agent you already run, set one or two environment variables, and every
+log line can show the request it belongs to.
+
 ## bromo-otel-extensions
 
 <CardGrid>

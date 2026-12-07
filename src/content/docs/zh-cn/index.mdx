@@ -1,0 +1,52 @@
+---
+title: bromo-dev
+description: 面向 OpenTelemetry 的开源扩展，支持 Java 和 Python。
+template: splash
+hero:
+  title: 追踪每一个请求的可观测性
+  tagline: OpenTelemetry 自动埋点的开源扩展，应用代码无需任何改动。
+  actions:
+    - text: 快速开始
+      link: https://github.com/bromo-dev/bromo-otel-extensions#readme
+      icon: right-arrow
+    - text: GitHub
+      link: https://github.com/bromo-dev
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## bromo-dev 做什么
+
+bromo-dev 为 OpenTelemetry 自动埋点开发开源扩展。自动埋点指的是无需修改应用代码就能完成链路追踪的 agent。这些扩展补上了生产系统需要、而上游项目没有提供的能力：一个请求
+ID 贯穿请求经过的每一个服务，Java 和 Python 都一样；同时可以控制哪些对外调用携带追踪头，让系统之外的合作方永远拿不到内部 ID。
+
+每个扩展都通过 OpenTelemetry 官方的扩展点加载，只是一个文件，没有任何额外依赖。把它和你已经在用的 agent 放在一起，设置一两个环境变量，每一行日志就能显示它属于哪个请求。
+
+## bromo-otel-extensions
+
+<CardGrid>
+	<Card title="一个请求 ID，贯穿所有服务" icon="seti:json">
+		`xrequestid` 传播器在 HTTP、gRPC 和消息队列上随 `traceparent` 一起传递 `x-request-id`，同一个请求跨服务、跨语言保持同一个
+		ID，每一行日志都能带上它。
+	</Card>
+	<Card title="调用合作方时不带追踪头" icon="warning">
+		发往指定主机的 HTTP 请求不带 `traceparent`、`tracestate` 和 `x-request-id`，客户端 span 照常记录。
+	</Card>
+	<Card title="Java agent 扩展" icon="seti:java">
+		为 OpenTelemetry Java agent 提供的一个 jar，支持 Java 8 及以上。
+	</Card>
+	<Card title="Python 入口点" icon="seti:python">
+		`pip install` 之后，OpenTelemetry 自动埋点即可发现它。支持 Python 3.8 及以上。
+	</Card>
+</CardGrid>
+
+<LinkCard title="阅读文档" href="https://github.com/bromo-dev/bromo-otel-extensions#readme" />
+<LinkCard title="下载最新版本" href="https://github.com/bromo-dev/bromo-otel-extensions/releases" />
+
+## 开源
+
+所有项目都在
+[Apache License 2.0](https://github.com/bromo-dev/bromo-otel-extensions/blob/main/LICENSE) 下公开开发，欢迎在
+[GitHub](https://github.com/bromo-dev) 提交 issue 和 pull request。bromo-dev 与 OpenTelemetry 项目及 CNCF 无隶属关系。

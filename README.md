@@ -1,6 +1,6 @@
 # bromo-dev.github.io
 
-The bromo-dev website: [bromo.dev](https://bromo.dev). Built with [Astro](https://astro.build) and
+The bromo-dev website: [developer.bromo.dev](https://developer.bromo.dev), in English and Simplified Chinese. Built with [Astro](https://astro.build) and
 [Starlight](https://starlight.astro.build), published by GitHub Pages.
 
 ## Develop
@@ -18,7 +18,8 @@ npm run preview   # serves dist/
 
 | Path | What |
 |---|---|
-| `src/content/docs/index.mdx` | the home page |
+| `src/content/docs/index.mdx` | the home page, in English |
+| `src/content/docs/zh-cn/` | the same pages in Simplified Chinese, same file names (a page missing here falls back to English) |
 | `src/content/docs/<project>/` | a project's documentation, one Markdown file per page (none yet) |
 | `astro.config.mjs` | site settings; a project's pages go in a `sidebar` there |
 | `public/` | files served as they are, `CNAME` included (the custom domain) |
