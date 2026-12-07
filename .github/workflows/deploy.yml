@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # Installs with the lock file, builds into dist/ and uploads it as the Pages artifact.
-      - uses: withastro/action@v5
+      - uses: withastro/action@v6
         with:
           node-version: 24
 
@@ -38,4 +38,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
