@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mount Bromo at sunrise">
+  <title>Mount Bromo at sunrise</title>
+  <defs>
+    <linearGradient id="full-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1b4d"/>
+      <stop offset="0.45" stop-color="#b8456b"/>
+      <stop offset="0.75" stop-color="#f28c38"/>
+      <stop offset="1" stop-color="#ffd08a"/>
+    </linearGradient>
+    <linearGradient id="full-sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b48c"/>
+      <stop offset="1" stop-color="#9c7353"/>
+    </linearGradient>
+    <linearGradient id="full-bromo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a3546"/>
+      <stop offset="1" stop-color="#3b2333"/>
+    </linearGradient>
+    <linearGradient id="full-batok" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7a4a"/>
+      <stop offset="1" stop-color="#2f4d32"/>
+    </linearGradient>
+    <clipPath id="full-tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#full-tile)">
+    <!-- Sky and the rising sun -->
+    <rect width="64" height="64" fill="url(#full-sky)"/>
+    <circle cx="47" cy="35" r="7" fill="#ffe3a3" opacity="0.9"/>
+
+    <!-- Semeru, far behind, with its own plume -->
+    <path d="M26 48 L50 14 L64 31 L64 48 Z" fill="#7a4a6a" opacity="0.8"/>
+    <path d="M50 14 c1.5 -3 5 -4 7 -3 c2 1 4 0 5 -1" fill="none" stroke="#f3e6ee" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Bromo: a wide, truncated cone with a broken crater rim -->
+    <path d="M10 46 L24 27 L29 28.5 L32 27.5 L36 28.5 L41 27 L56 46 Z" fill="url(#full-bromo)"/>
+    <path d="M24 27 L29 28.5 L32 27.5 L36 28.5 L41 27" fill="none" stroke="#2a1622" stroke-width="1.2" stroke-linejoin="round"/>
+
+    <!-- The crater's smoke -->
+    <g fill="#f5f1f4">
+      <path d="M28.5 28 C27 24 29.5 21.5 28 18.5 C26 14.5 29 10.5 31.5 9 C30.5 12 34 13 33.5 16.5 C36.5 18 36 22 35.5 24.5 C35 26.5 36 27.5 36.5 28 Z" opacity="0.95"/>
+      <circle cx="29.5" cy="17" r="3.8" opacity="0.85"/>
+      <circle cx="34.5" cy="13.5" r="4.2" opacity="0.75"/>
+      <circle cx="30" cy="9" r="3.8" opacity="0.6"/>
+      <circle cx="35" cy="5.5" r="3.2" opacity="0.45"/>
+    </g>
+
+    <!-- Batok in front: a ribbed cone -->
+    <path d="M0 50 L15 30 L31 50 Z" fill="url(#full-batok)"/>
+    <g stroke="#253d28" stroke-width="0.9" stroke-linecap="round" opacity="0.8">
+      <path d="M15 31 L5 49"/>
+      <path d="M15 31 L10 49"/>
+      <path d="M15 31 L15 49"/>
+      <path d="M15 31 L20 49"/>
+      <path d="M15 31 L25 49"/>
+    </g>
+
+    <!-- The sea of sand, with morning mist -->
+    <path d="M0 47 Q32 43 64 47 L64 64 L0 64 Z" fill="url(#full-sand)"/>
+    <path d="M0 47.5 Q32 44 64 47.5 L64 50 Q32 46.5 0 50 Z" fill="#fff4e6" opacity="0.55"/>
+    <path d="M6 56 Q22 54 38 56.5 M30 60 Q44 58 60 60.5" fill="none" stroke="#b8906b" stroke-width="0.8" opacity="0.7"/>
+  </g>
+</svg>

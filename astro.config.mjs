@@ -14,6 +14,13 @@ export default defineConfig({
 			title: 'bromo-dev',
 			description: 'Open-source extensions for OpenTelemetry.',
 			logo: { src: './src/assets/logo.svg', replacesTitle: false },
+			// The mark: src/assets/logo.svg (also public/favicon.svg). The PNG/ICO files in public/ are exported from it;
+			// src/assets/logo-full.svg is the detailed variant for large sizes.
+			favicon: '/favicon.svg',
+			head: [
+				{ tag: 'link', attrs: { rel: 'icon', href: '/favicon.ico', sizes: '32x32' } },
+				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' } },
+			],
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/bromo-dev' }],
 			editLink: { baseUrl: 'https://github.com/bromo-dev/bromo-dev.github.io/edit/main/' },
 			lastUpdated: true,
