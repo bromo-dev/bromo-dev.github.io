@@ -1,0 +1,41 @@
+name: deploy
+
+# Builds the site and publishes it with GitHub Pages, at https://bromo.dev (public/CNAME).
+# Repository settings: Pages, source "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Installs with the lock file, builds into dist/ and uploads it as the Pages artifact.
+      - uses: withastro/action@v5
+        with:
+          node-version: 24
+
+  deploy:
+    # Pull requests only build.
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
